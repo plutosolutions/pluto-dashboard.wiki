@@ -5,4 +5,4 @@
 [Contact](http://www.plutosols.com/Contact) | 
 [Website](http://www.plutosols.com) | 
 
-Pluto Dashboard is using ASP.NET, ASP.NET MVC, and C#.NET. Even though, we are interested in the ASP.NET Core, the latest technologies for a new incoming project development, but we still need to setting up with ASP.NET and ASP.NET MVC to maintain and support customers using this version. We prefer using webpack, a modern JavaScript both of Angular and React.
+We are still keeping development with ASP.NET Web form and ASP.NET MVC C#.NET even though, we are interested in the ASP.NET Core, for upcoming projects. We are keeping ASP.NET and ASP.NET MVC to support customers still using this version.
